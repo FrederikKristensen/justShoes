@@ -13,15 +13,17 @@ const Navbar = () => {
   return (
     <nav>
       <div className="grid grid-cols-3 p-2 font-bold text-center">
-        <div className="text-blue-600 text-3xl">
+        <div className="text-blue-600 text-3xl 2xl:text-7xl">
           <NavLink to="/" end>
             JustShoes
           </NavLink>
         </div>
-        <NavLink to="/profile" end>
-          Profile
-        </NavLink>
-        <div className="relative text-blue-500 text-xl">
+        <div className="text-blue-500 text-xl 2xl:text-4xl pt-2">
+          <NavLink to="/profile" end>
+            Profile
+          </NavLink>
+        </div>
+        <div className="relative text-blue-500 text-xl 2xl:text-4xl pt-2">
           <NavLink className="flex items-center" to="/basket" end>
             <FaShoppingBasket className="m-1" />
             {countBasket() > 0 && (

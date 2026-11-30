@@ -6,13 +6,13 @@
 }
 
 h1 {
-	@apply font-bold;
+	@apply 2xl:text-4xl xl:text-2xl font-bold;
 }
 
 h2 {
-	@apply text-sm font-medium;
+	@apply 2xl:text-3xl lg:text-xl md:text-lg font-semibold;
 }
 
 h3 {
-	@apply text-xs;
+	@apply 2xl:text-2xl lg:text-base justify-self-center;
 }

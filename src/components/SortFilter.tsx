@@ -52,64 +52,72 @@ const SortFilter = ({ Shoes }: SortFilterProp) => {
 
   return (
     <>
-      <div className="grid grid-cols-4">
-        <div className="grid grid-cols-3 pt-1 gap-3 mx-auto col-span-3">
-          <div className="flex items-center border border-gray-400 rounded-lg bg-gray-200 text-center p-1">
-            <IoIosColorPalette />
-            <select
-              className="px-1"
-              value={filterColor}
-              onChange={(e) => handleFilterColor(e.target.value)}
-            >
-              <option value={''}>All Colors</option>
-              <option value={'Yellow'}>Yellow</option>
-              <option value={'Black'}>Black</option>
-              <option value={'Brown'}>Brown</option>
-              <option value={'White'}>White</option>
-              <option value={'Blue'}>Blue</option>
-              <option value={'Red'}>Red</option>
-              <option value={'Gray'}>Gray</option>
-              <option value={'Pink'}>Pink</option>
-              <option value={'Green'}>Green</option>
-              <option value={'Purple'}>Purple</option>
-              <option value={'Orange'}>Orange</option>
-            </select>
+      <div className="grid grid-cols-3">
+        <div className="grid grid-cols-3 pt-1 gap-3 mx-auto col-span-2">
+          <div className="border border-gray-400 rounded-lg bg-gray-200 p-1">
+            <h2 className="flex items-center">
+              <IoIosColorPalette />
+              <select
+                className="px-1"
+                value={filterColor}
+                onChange={(e) => handleFilterColor(e.target.value)}
+              >
+                <option value={''}>All Colors</option>
+                <option value={'Yellow'}>Yellow</option>
+                <option value={'Black'}>Black</option>
+                <option value={'Brown'}>Brown</option>
+                <option value={'White'}>White</option>
+                <option value={'Blue'}>Blue</option>
+                <option value={'Red'}>Red</option>
+                <option value={'Gray'}>Gray</option>
+                <option value={'Pink'}>Pink</option>
+                <option value={'Green'}>Green</option>
+                <option value={'Purple'}>Purple</option>
+                <option value={'Orange'}>Orange</option>
+              </select>
+            </h2>
           </div>
-          <div className="flex items-center border border-gray-400 rounded-lg bg-gray-200 text-center p-1">
-            <HiMiniSquares2X2 />
-            <select
-              className="px-1"
-              value={filterType}
-              defaultValue=""
-              onChange={(e) => handleFilterType(e.target.value)}
-            >
-              <option value={''}>All Types</option>
-              <option value={'Formal'}>Formal</option>
-              <option value={'Sport'}>Sport</option>
-              <option value={'Boots'}>Boots</option>
-              <option value={'Sneakers'}>Sneakers</option>
-              <option value={'Sandals'}>Sandals</option>
-            </select>
+          <div className="border border-gray-400 rounded-lg bg-gray-200 p-1">
+            <h2 className="flex items-center">
+              <HiMiniSquares2X2 />
+              <select
+                className="px-1"
+                value={filterType}
+                defaultValue=""
+                onChange={(e) => handleFilterType(e.target.value)}
+              >
+                <option value={''}>All Types</option>
+                <option value={'Formal'}>Formal</option>
+                <option value={'Sport'}>Sport</option>
+                <option value={'Boots'}>Boots</option>
+                <option value={'Sneakers'}>Sneakers</option>
+                <option value={'Sandals'}>Sandals</option>
+              </select>
+            </h2>
           </div>
           <div
-            className="flex items-center border border-gray-400 rounded-lg bg-gray-200 text-center p-1"
+            className="flex border border-gray-400 rounded-lg bg-gray-200 p-1"
             onClick={() => handleSort('size')}
           >
-            <TbRulerMeasure className="mx-0.5" />
-            Size{sort?.key === 'size' && (sort.direction === 'asc' ? ' ▲' : ' ▼')}
+            <h2 className="flex items-center text-center">
+              <TbRulerMeasure className="mx-0.5" />
+              Size{sort?.key === 'size' && (sort.direction === 'asc' ? ' ▲' : ' ▼')}
+            </h2>
           </div>
         </div>
-        <div className="pt-1 mx-auto place-items-end">
+        <div className="pt-1 mx-auto">
           <div
-            className="flex items-center border border-gray-400 rounded-lg bg-gray-200 text-center p-1"
+            className="flex border border-gray-400 rounded-lg bg-gray-200 p-1"
             onClick={() => handleSort('price')}
           >
-            <IoIosPricetag className="mx-0.5" />
-            Price{sort?.key === 'price' && (sort.direction === 'asc' ? ' ▲' : ' ▼')}
+            <h2 className="flex items-center">
+              <IoIosPricetag className="mx-0.5" />
+              Price{sort?.key === 'price' && (sort.direction === 'asc' ? ' ▲' : ' ▼')}
+            </h2>
           </div>
         </div>
       </div>
-      <div className="grid grid-cols-3 gap-2 mx-1 mt-1 p-3 rounded-xl bg-gray-200">
+      <div className="grid 2xl:grid-cols-4 xl:grid-cols-5 lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-3 gap-2 mx-auto mt-1 p-3 rounded-xl bg-gray-200 max-w-7xl">
         {listData.map((e) => {
           return (
             <Shocard

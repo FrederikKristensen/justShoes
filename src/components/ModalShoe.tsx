@@ -27,23 +27,23 @@ const ModalShoe = ({
   return (
     <>
       <dialog
-        className="m-auto p-3 md:p-5 rounded-sm w-60 md:w-120"
+        className="m-auto lg:w-6/12 md:w-9/12 p-3 md:p-5 rounded-sm"
         ref={dialogRef}
         onClick={handleClosing}
       >
-        <img src={image} className="w-full h-45 object-cover rounded-lg" />
-        <div className="grid grid-cols-2">
-          <h1 className="col-span-2 justify-self-center">{name}</h1>
-          <h3 className="justify-self-center">Size: {size}</h3>
-          <h3 className="justify-self-center">Type: {type}</h3>
-          <h3 className="justify-self-center">Color: {color}</h3>
-          <h2 className="justify-self-center ">Price: {price}</h2>
+        <img src={image} className="w-full lg:h-110 object-cover rounded-lg" />
+        <div className="grid grid-cols-2 gap-1">
+          <h1 className="col-span-2 justify-self-center pt-1 text-xl md:text-2xl">{name}</h1>
+          <h3>Size: {size}</h3>
+          <h3>Type: {type}</h3>
+          <h3>Color: {color}</h3>
+          <h3>Price: {price}</h3>
         </div>
         <button
           onClick={() => addToBasket({ id, name, size, type, color, price, image })}
-          className="w-full text-center border-2 rounded-sm m-1 cursor-pointer"
+          className="w-full text-center border-2 rounded-sm m-1 mt-3 cursor-pointer 2xl:h-15 md:h-10 font-semibold"
         >
-          Add to cart
+          <h2>Add to cart</h2>
         </button>
       </dialog>
     </>
