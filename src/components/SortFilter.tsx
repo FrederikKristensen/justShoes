@@ -115,7 +115,7 @@ const SortFilter = ({ Shoes }: SortFilterProp) => {
           </div>
         </div>
       </div>
-      <div className="grid 2xl:grid-cols-5 xl:grid-cols-5 lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-3 gap-2 mx-auto mt-1 p-3 rounded-xl bg-gray-200 max-w-7xl">
+      <div className="grid 2xl:grid-cols-5 xl:grid-cols-5 lg:grid-cols-4 md:grid-cols-3 gap-2 mx-auto mt-1 p-3 rounded-xl bg-gray-200  xl:max-w-7xl lg:max-w-4xl md:max-w-2xl">
         {listData.map((e) => {
           return (
             <Shocard

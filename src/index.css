@@ -6,7 +6,7 @@
 }
 
 h1 {
-	@apply 2xl:text-4xl xl:text-2xl font-bold;
+	@apply 2xl:text-4xl lg:text-2xl md:text-xl font-bold;
 }
 
 h2 {
