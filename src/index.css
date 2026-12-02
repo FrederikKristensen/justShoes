@@ -10,9 +10,9 @@ h1 {
 }
 
 h2 {
-	@apply 2xl:text-3xl lg:text-xl md:text-lg font-semibold;
+	@apply 2xl:text-lg lg:text-xl md:text-lg font-semibold;
 }
 
 h3 {
-	@apply 2xl:text-2xl lg:text-base justify-self-center;
+	@apply 2xl:text-base lg:text-base justify-self-center;
 }

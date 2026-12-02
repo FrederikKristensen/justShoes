@@ -31,7 +31,7 @@ const ModalShoe = ({
         ref={dialogRef}
         onClick={handleClosing}
       >
-        <img src={image} className="w-full lg:h-110 object-cover rounded-lg" />
+        <img src={image} className="w-full lg:h-110 2xl:h-140 object-cover rounded-lg" />
         <div className="grid grid-cols-2 gap-1">
           <h1 className="col-span-2 justify-self-center pt-1 text-xl md:text-2xl">{name}</h1>
           <h3>Size: {size}</h3>

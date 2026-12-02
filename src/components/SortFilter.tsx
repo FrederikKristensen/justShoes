@@ -53,7 +53,7 @@ const SortFilter = ({ Shoes }: SortFilterProp) => {
   return (
     <>
       <div className="grid grid-cols-3">
-        <div className="grid grid-cols-3 pt-1 gap-3 mx-auto col-span-2">
+        <div className="grid grid-cols-3 pt-2 gap-3 mx-auto col-span-2">
           <div className="border border-gray-400 rounded-lg bg-gray-200 p-1">
             <h2 className="flex items-center">
               <IoIosColorPalette />
@@ -63,7 +63,6 @@ const SortFilter = ({ Shoes }: SortFilterProp) => {
                 onChange={(e) => handleFilterColor(e.target.value)}
               >
                 <option value={''}>All Colors</option>
-                <option value={'Yellow'}>Yellow</option>
                 <option value={'Black'}>Black</option>
                 <option value={'Brown'}>Brown</option>
                 <option value={'White'}>White</option>
@@ -72,7 +71,6 @@ const SortFilter = ({ Shoes }: SortFilterProp) => {
                 <option value={'Gray'}>Gray</option>
                 <option value={'Pink'}>Pink</option>
                 <option value={'Green'}>Green</option>
-                <option value={'Purple'}>Purple</option>
                 <option value={'Orange'}>Orange</option>
               </select>
             </h2>
@@ -117,7 +115,7 @@ const SortFilter = ({ Shoes }: SortFilterProp) => {
           </div>
         </div>
       </div>
-      <div className="grid 2xl:grid-cols-4 xl:grid-cols-5 lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-3 gap-2 mx-auto mt-1 p-3 rounded-xl bg-gray-200 max-w-7xl">
+      <div className="grid 2xl:grid-cols-5 xl:grid-cols-5 lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-3 gap-2 mx-auto mt-1 p-3 rounded-xl bg-gray-200 max-w-7xl">
         {listData.map((e) => {
           return (
             <Shocard
