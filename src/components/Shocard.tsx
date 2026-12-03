@@ -16,20 +16,29 @@ const Shocard = ({ id, name, type, size, color, price, image }: ShocardProps) =>
 
   return (
     <>
-      <button onClick={() => dialogRef.current?.showModal()} className="cursor-pointer">
-        <div className="relative bg-gray-400 rounded-lg min-w-33 overflow-hidden pb-3">
-          <div className="relative">
-            <img src={image} className="w-full h-35 object-cover" />
-          </div>
-          <div className="grid grid-cols-2 whitespace-nowrap">
-            <h2 className="col-span-2">{name}</h2>
-            <h3>Size: {size}</h3>
-            <h3>Type: {type}</h3>
-            <h3>Color: {color}</h3>
-            <h3>Price: {price}</h3>
-          </div>
+      <div
+        className="relative group bg-gray-400 rounded-lg min-w-33 overflow-hidden pb-3 cursor-pointer"
+        onClick={() => dialogRef.current?.showModal()}
+      >
+        <div className="relative">
+          <img src={image} className="w-full h-35 object-cover" />
         </div>
-      </button>
+        <div className="grid grid-cols-2 whitespace-nowrap">
+          <h2 className="col-span-2">{name}</h2>
+          <h3>Size: {size}</h3>
+          <h3>Type: {type}</h3>
+          <h3>Color: {color}</h3>
+          <h3>Price: {price}</h3>
+        </div>
+        <button
+          className="absolute top-0 right-2 text-lg text-red-500 opacity-0 group-hover:opacity-100"
+          onClick={(e) => {
+            e.stopPropagation();
+          }}
+        >
+          ❤︎⁠
+        </button>
+      </div>
 
       {dialogRef && (
         <ModalShoe
