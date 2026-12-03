@@ -1,9 +1,9 @@
-import type { Ref } from 'react';
+import type { RefObject } from 'react';
 import type { ShocardProps } from './Shocard';
 import { useBasketContext } from '../context/BasketContext';
 
 type ModalShoeProps = {
-  dialogRef: Ref<HTMLDialogElement>;
+  dialogRef: RefObject<HTMLDialogElement | null>;
 };
 
 const ModalShoe = ({
@@ -31,6 +31,12 @@ const ModalShoe = ({
         ref={dialogRef}
         onClick={handleClosing}
       >
+        <button
+          className="absolute items-center justify-center h-8 m-1 font-bold bg-gray-400 aspect-square rounded-full right-5"
+          onClick={() => dialogRef.current?.close()}
+        >
+          X
+        </button>
         <img
           src={image}
           className="w-full 2xl:h-140 lg:h-110 md:h-110 h-100 object-cover rounded-lg"
