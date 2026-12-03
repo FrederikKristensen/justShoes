@@ -1,5 +1,6 @@
 import { useRef } from 'react';
 import ModalShoe from './ModalShoe';
+import { useFavoriteContext } from '../context/FavoriteContext';
 
 export type ShocardProps = {
   id: number;
@@ -13,6 +14,8 @@ export type ShocardProps = {
 
 const Shocard = ({ id, name, type, size, color, price, image }: ShocardProps) => {
   const dialogRef = useRef<HTMLDialogElement | null>(null);
+
+  const { addFavorite } = useFavoriteContext();
 
   return (
     <>
@@ -34,6 +37,7 @@ const Shocard = ({ id, name, type, size, color, price, image }: ShocardProps) =>
           className="absolute top-0 right-2 text-lg text-red-500 opacity-0 group-hover:opacity-100"
           onClick={(e) => {
             e.stopPropagation();
+            addFavorite({ id, name, size, type, color, price, image });
           }}
         >
           ❤︎⁠
